@@ -1,0 +1,69 @@
+header {
+    margin-left: 310px;
+    margin-right: 310px;
+    border-radius: 3px;
+    border: 3px solid black;
+    text-align: center;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #07102D;
+}
+
+.logo2 {
+    width: 650px;
+    height: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+.menuUL {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    list-style: none;
+    padding: 10px;
+    margin: 5px;
+    background-color: #1A2C4A;
+}
+
+.menuLI {
+    border: 1px solid black;
+    padding: 5px;
+    background-color: white;
+    border-radius: 3px;
+    width: 100px;
+}
+
+.sectiongame {
+    margin-left: 310px;
+    margin-right: 310px;
+    border-radius: 3px;
+    border: 3px solid black;
+    background-color: white;
+    padding: 5px;
+    margin-bottom: 10px;
+    background-color: #07102D;
+    color:white;
+}
+
+.sectiongame2 {
+    margin-left: 310px;
+    margin-right: 310px;
+    border-radius: 3px;
+    border: 3px solid black;
+    background-color: white;
+    padding: 5px;
+    margin-bottom: 10px;
+    background-color: #07102D;
+    color:white;
+    display: flex;
+    flex-direction: column;
+}
