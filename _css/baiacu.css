@@ -1,3 +1,16 @@
+* {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+body {
+    background-image: url(../_images/Fugu-fundo.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
 header {
     margin-left: 310px;
     margin-right: 310px;
@@ -32,14 +45,28 @@ header {
     padding: 10px;
     margin: 5px;
     background-color: #1A2C4A;
+    display: flex; 
+    justify-content: center; 
+    gap: 30px; 
 }
 
 .menuLI {
     border: 1px solid black;
     padding: 5px;
-    background-color: white;
     border-radius: 3px;
     width: 100px;
+    background-color: #F3F5F4;
+    color: #ffffff; 
+    text-decoration: none; 
+    font-weight: bold;
+}
+
+.menuLI:hover {
+    transform: scale(1.05);
+}
+
+a:hover {
+    color: #06C2B9;
 }
 
 .sectiongame {
@@ -51,7 +78,7 @@ header {
     padding: 5px;
     margin-bottom: 10px;
     background-color: #07102D;
-    color:white;
+    color: white;
 }
 
 .sectiongame2 {
@@ -63,7 +90,42 @@ header {
     padding: 5px;
     margin-bottom: 10px;
     background-color: #07102D;
-    color:white;
+    color: white;
+    flex-direction: row;
+    display: flex; 
+    align-items: center; 
+    gap: 30px;
+}
+
+.refimg {
+    padding: 0px;
+    border-radius: 10px;
+    width: 100%; 
+    max-width: 350px; 
+    object-fit: cover;
+}
+
+.refimg:hover {
+    transform: scale(1.05);
+}
+
+.imag {
     display: flex;
     flex-direction: column;
+    margin-left: 100px;
+    margin-right: 16px;
+    gap: 16px;
+
 }
+
+footer {
+    display: flex; 
+    justify-content: space-between;
+}
+
+.caixaCopyright {
+    border-top: 3px solid #1A2C4A;
+    text-align: center; 
+    margin-top: 20px;
+}
+
