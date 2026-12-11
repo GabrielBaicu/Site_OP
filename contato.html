@@ -1,12 +1,130 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Fugu | Contato</title>
+    <link rel="stylesheet" href="_css/baiacu.css">
 </head>
-<body>
-    <h1>qwerty</h1>
 
+<body>
+    <header>
+        <div class="logo">
+            <img class="logo2" src="_images/Fugu-consutoria.jpeg"
+                alt="Logo da Fugu Consultoria de TI com um baiacu estilizado">
+        </div>
+        <nav>
+            <ul class="menuUL">
+                <li class="menuLI"><a href="index.html">Home</a></li>
+                <li class="menuLI"><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="sectionform">
+        <div class="Fcontato">
+            <fieldset>
+                <legend>Formulario para contato</legend>
+                <form>
+                    <label>Nome completo:</label>
+                    <p></p>
+                    <input class="inputs" type="text" placeholder="Digite seu nome completo" required>
+                    <p></p>
+
+                    <label>E-mail:</label>
+                    <p></p>
+                    <input class="inputs" type="email" placeholder="seu@email.com" required>
+                    <p></p>
+
+                    <label>Telefone:</label>
+                    <p></p>
+                    <input class="inputs" type="tel" placeholder="(00) 00000-0000" required>
+                    <p></p>
+
+                    <label>Assunto:</label>
+                    <p></p>
+                    <input class="inputs" type="text" placeholder="Ex.: Suporte técnico" required>
+                    <p></p>
+
+                    <label>Mensagem:</label>
+                    <p></p>
+                    <textarea placeholder="Escreva sua mensagem" required></textarea>
+                    <p></p>
+                    
+                    <input type="submit" value="Enviar">
+                </form>
+            </fieldset>
+        </div>
+
+        <div class="Sservico">
+            <fieldset>
+                <legend>Formulario de solicitação de serviço</legend>
+                <form>
+                    <label>Nome da empresa cliente:</label>
+                    <p></p>
+                    <input class="inputs" type="text" placeholder="Digite o nome da empresa" required>
+                    <p></p>
+
+                    <label>Nome completo do responsavel:</label>
+                    <p></p>
+                    <input class="inputs" type="text" placeholder="Digite o nome do responsável" required>
+                    <p></p>
+
+                    <label>E-mail para contado da empresa:</label>
+                    <p></p>
+                    <input class="inputs" type="email" placeholder="contato@empresa.com" required>
+                    <p></p>
+
+                    <label>Telefone da empresa:</label>
+                    <p></p>
+                    <input class="inputs" type="tel" placeholder="(00) 00000-0000" required>
+                    <p></p>
+
+                    <label>Tipo de serviço desejado:</label>
+                    <p></p>
+                    <select class="inputs" required>
+                        <option value="" disabled selected>Selecione o serviço desejado...</option>
+                        <option>Segurança da Informação</option>
+                        <option>Infraestrutura de Redes e Conectividade</option>
+                        <option>Suporte Técnico e Gestão de Ambientes</option>
+                        <option>Consultoria em Sistemas e Cloud</option>
+                        <option>Diagnóstico Geral / Múltiplos Serviços</option>
+                    </select>
+                    <p></p>
+
+                    <label>Descrição da necessidade:</label>
+                    <p></p>
+                    <textarea placeholder="Descreva a necessidade da empresa" required></textarea>
+                    <p></p>
+
+                    <input type="submit" value="Enviar">
+                </form>
+            </fieldset>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <div class="rodape-colunas">
+            <div>
+                <h2>Informações</h2>
+                <p><strong>Fugu Consultoria de TI</strong></p>
+                <p>Defesa adaptativa e inteligência tecnológica para o seu negócio.</p>
+            </div>
+            <div>
+                <h2>Contatos</h2>
+                <address>
+                    E-mail: <a href="mailto:gabigrfoloni@gmail.com">contato@fuguti.com.br</a><br>
+                    Telefone: (11) 4002-8922 / WhatsApp: (11) 99876-5432<br>
+                    Endereço: Av. dos Abacates, 1822, Macapá, AP<br><br>
+                    <a href="contato.html">
+                        <button class="btn-contato"> Solicitar Consultoria / Contato</button>
+                    </a>
+                </address>
+            </div>
+            <div class="caixaCopyright"><p>© 2026 Fugu Consultoria de TI. Todos os direitos reservados.</p></div>
+        </div>
+    </footer>
 </body>
+
 </html>
